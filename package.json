@@ -1,0 +1,12 @@
+{
+  "name": "devops-pipelines",
+  "version": "1.0.0",
+  "description": "devops pipelines",
+  "license": "ISC",
+  "author": "aksh.iem22@gmail.com",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
